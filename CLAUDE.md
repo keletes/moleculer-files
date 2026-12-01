@@ -7,6 +7,7 @@
 - **Published to GitHub Packages as `@keletes/moleculer-files`** (https://npm.pkg.github.com). Consumers depend on `"@keletes/moleculer-files": "^X.Y.Z"` and import `@keletes/moleculer-files` directly (no alias of the old name).
 - **`dist/` is built by the release only** (`@semantic-release/exec` runs `yarn build` before publish) and ships in the package. It is gitignored: never commit it.
 - `yarn.lock` is committed (CI installs with `--frozen-lockfile`). `moleculer` is a peer dependency.
+- **DRY:** reuse or extend an existing helper, component or pattern of this repo before writing a new block; extract a shared one rather than copying a block a second time; when deduplicating a delicate path, write tests that pin its current behaviour first. Every behaviour change ships with tests that would fail without it.
 
 ## Commands
 
