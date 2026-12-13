@@ -17,7 +17,7 @@ yarn test     # jest; in-memory storage driver, no external infrastructure
 yarn build    # tsc -> dist/
 ```
 
-CI (`verify.yml`): `verify` (typecheck, lint, build, audit) and `test` are the required checks on `master`.
+CI (`verify.yml`): `verify` (typecheck, lint, build, audit) and `test` are the required checks on `master`. Dependabot (`.github/dependabot.yml`) opens security update PRs only, with Conventional Commits titles (`fix(deps)`, `chore(deps)`).
 
 ## Gotchas
 
